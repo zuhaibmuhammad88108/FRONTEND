@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 
 
-const API_URL = "http://localhost:5000/api/woods";
+const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = `${BASE_URL}/api/woods`;
 
 
 const HomeDetail = () => {
@@ -172,7 +173,7 @@ const HomeDetail = () => {
                 src={
                   wood.image
                   ?
-                  `http://localhost:5000${wood.image}`
+                  `${BASE_URL}${wood.image}`
                   :
                   "https://via.placeholder.com/400"
                 }

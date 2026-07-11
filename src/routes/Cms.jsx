@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import "../global.css";
 
-const API_URL = "http://localhost:5000/api/woods";
+const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = `${BASE_URL}/api/woods`;
 
 const tokens = {
   bg: "#EEF1EF",
